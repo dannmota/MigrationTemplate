@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <UserSecretsId>dotnet-MigrationEngine.Worker-a60d42f1-0626-4523-8ec3-1fdf8a6ba62e</UserSecretsId>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.0" />
+        <PackageReference Include="AspNetCore.HealthChecks.UI.Client" Version="8.0.1" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\MigrationEngine.Application\MigrationEngine.Application.csproj" />
+        <ProjectReference Include="..\MigrationEngine.Infrastructure\MigrationEngine.Infrastructure.csproj" />
+    </ItemGroup>
+
+</Project>
